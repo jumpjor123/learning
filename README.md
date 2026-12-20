@@ -4,7 +4,7 @@ Personal learning experiments repository.
 
 ## Repository status (`main`)
 
-On the default branch, the only tracked file is this README. There is no application code, automated test suite, `AGENTS.md`, or GitHub Actions workflow in this tree.
+On the default branch, the only tracked files are this README and `.gitignore`. There is no application code, automated test suite, `AGENTS.md`, or GitHub Actions workflow in this tree.
 
 ## Branches and open pull requests
 
