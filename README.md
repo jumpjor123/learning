@@ -1,19 +1,17 @@
-# learning
+# Learning
 
-Personal learning experiments repository.
+Personal learning experiments. There's no product here and nothing is maintained, so read it as a notebook rather than a project.
 
-## Repository status (`main`)
+## What's actually in it
 
-On the default branch, the only tracked files are this README and `.gitignore`. There is no application code, automated test suite, `AGENTS.md`, or GitHub Actions workflow in this tree.
+On `main`, very little: this README and `.gitignore`. There's no application code, test suite or CI workflow in the default tree.
 
-## Branches and open pull requests
+The real work sits on a branch that was never merged. `codex/build-french-learning-application` holds a Flask web UI and CLI for B1 French activities, and [pull request #1](https://github.com/jumpjor123/learning/pull/1) is still open against it. Whether that ever merges is an open question rather than a plan.
 
-Application code lives on other branches and is not merged into `main` yet. For example:
+## Running anything
 
-- Branch `codex/build-french-learning-application` — Flask web UI and CLI for B1 French activities (see [open PR #1](https://github.com/jumpjor123/learning/pull/1)).
+Check the branch you want first, since `main` has nothing to run. Where code exists, use a Python virtual environment and install from `requirements.txt` if the branch carries one.
 
-Jordan decides whether and how to merge that work; this document only describes what exists today.
+## Honest state
 
-## Local development
-
-After code is present on your branch, use a Python virtual environment and install dependencies from `requirements.txt` if that file exists on the branch you are working on.
+Dormant since October 2025. French practice moved elsewhere, and this repo stays because the branch is a reasonable record of an early attempt, not because anyone is coming back to it soon.
